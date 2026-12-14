@@ -51,7 +51,7 @@ public class CreateGame : ICommand
         try
         {
             _gameService.CreateGame(gameType, currentPlayer, opponent, rating);
-            Console.WriteLine("Game created successfully!");
+            
         }
         catch (Exception ex)
         {

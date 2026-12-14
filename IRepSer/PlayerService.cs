@@ -71,11 +71,10 @@ public class PlayerService : IPlayerService
         var player = Repository.GetPlayer(username);
         if (player != null && player.CheckPassword(password))
         {
-            Console.WriteLine("Login successful!");
             return true;
         }
 
-        Console.WriteLine("Invalid username or password.");
+        
         return false;
     }
 

@@ -39,6 +39,6 @@ public class GameService : IGameService
         player1.AddGameToHistory(game);
         player2.AddGameToHistory(game);
 
-        Console.WriteLine($"Game saved: {game.PlayerName} against {game.OpponentName} - Won: {game.GameResult}");
+        Console.WriteLine($"Game saved: {game.PlayerName} against {game.OpponentName} - Result: {game.GameResult}");
     }
 }
