@@ -12,7 +12,7 @@ public class DbContext
         Games = new List<BasicGame>();
         this.CurrentUser = CurrentUser;
         Players.Add(new User("John Doe","Password",13));
-        Players.Add(new User("ABOBA228","qwerty",13));
+        Players.Add(new User("FunGuy","qwerty",13));
         Players.Add(new User("The Marked One","123456",99));
     }
 }
